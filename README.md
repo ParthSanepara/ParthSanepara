@@ -1,11 +1,11 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Parth%20Sanepara&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Embedded%20Firmware%20Engineer%20%E2%80%A2%20BLE%20%E2%80%A2%20Zephyr%20%E2%80%A2%20IoT&descAlignY=58&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Parth%20Sanepara&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Embedded%20Firmware%20Engineer%20%E2%80%A2%20BLE%20%E2%80%A2%20Zephyr%20%E2%80%A2%20IoT%20%E2%80%A2%20EU%20CRA&descAlignY=58&descSize=16" />
 </p>
 
 <p align="center">
   <a href="https://github.com/ParthSanepara">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Building+ultra-low-power+connected+devices+%F0%9F%94%8B;Nordic+nRF52+%7C+nRF54+%7C+nRF91+%E2%80%A2+Zephyr+RTOS;BLE+%E2%80%A2+Channel+Sounding+%E2%80%A2+NB-IoT+%2F+LTE-M;From+schematic+review+to+cloud+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+ultra-low-power+connected+devices+%F0%9F%94%8B;Nordic+nRF52+%7C+nRF54+%7C+nRF91+%E2%80%A2+Zephyr+RTOS;BLE+%E2%80%A2+Channel+Sounding+%E2%80%A2+NB-IoT+%2F+LTE-M;Secure-by-design+firmware+for+the+EU+Cyber+Resilience+Act+%F0%9F%9B%A1%EF%B8%8F;Self-hosted+GitHub+Actions+runners+%F0%9F%90%B3;From+schematic+review+to+cloud+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
@@ -14,6 +14,13 @@
   <a href="https://dev.to/parthsanepara"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
   <a href="https://github.com/ParthSanepara?tab=followers"><img src="https://img.shields.io/github/followers/ParthSanepara?style=for-the-badge&logo=github&label=Follow&color=181717" /></a>
   <img src="https://komarev.com/ghpvc/?username=ParthSanepara&style=for-the-badge&color=2c5364&label=Profile+Views" />
+</p>
+
+<p align="center">
+  <a href="#%EF%B8%8F-eu-cyber-resilience-act-cra"><img src="https://img.shields.io/badge/EU%20CRA-secure--by--design-003399?style=flat-square&logo=europeanunion&logoColor=FFCC00" /></a>
+  <img src="https://img.shields.io/badge/Zephyr-contributor-7929D2?style=flat-square&logo=zephyrproject&logoColor=white" />
+  <a href="https://hub.docker.com/r/parthsanepara/github-action-runner"><img src="https://img.shields.io/docker/pulls/parthsanepara/github-action-runner?style=flat-square&logo=docker&logoColor=white&label=runner%20pulls&color=2496ED" /></a>
+  <a href="https://chromewebstore.google.com/detail/gitsync/bnojofeconokhnddefoabfhabgdlmhkj"><img src="https://img.shields.io/chrome-web-store/users/bnojofeconokhnddefoabfhabgdlmhkj?style=flat-square&logo=googlechrome&logoColor=white&label=GitSync%20users&color=34A853" /></a>
 </p>
 
 ---
@@ -44,9 +51,75 @@ static const engineer_t parth = {
 - 🏢 Senior Embedded Firmware Engineer at **Thingularity Consulting**
 - 🔬 I take devices from **schematic review → board bring-up → firmware → cloud** (AWS IoT Core)
 - 🧩 Independent consultant for **BLE code reviews** and **nRF feasibility assessments**
-- 🌱 Building an open **IoT platform (HPRS)** and developer tools on the side — latest: **[GitSync](https://chromewebstore.google.com/detail/gitsync/bnojofeconokhnddefoabfhabgdlmhkj)**
-- 🛡️ Learning and adapting to the **EU Cyber Resilience Act (CRA)** — bringing secure-by-design practices into embedded firmware
+- 🌱 Building an open **IoT platform (HPRS)** and developer tools on the side — latest: **[github-action-runner](https://github.com/ParthSanepara/github-action-runner)** and **[GitSync](https://chromewebstore.google.com/detail/gitsync/bnojofeconokhnddefoabfhabgdlmhkj)**
+- 🛡️ Implementing the **EU Cyber Resilience Act (CRA)** on my own products — secure-by-design firmware, SBOMs and vulnerability handling ([details ↓](#%EF%B8%8F-eu-cyber-resilience-act-cra))
 - 💬 Ask me about **Zephyr, nRF Connect SDK, BLE power optimization, and battery-life budgeting**
+
+---
+
+### 🔥 Currently Building (Open Source)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🐳 [github-action-runner](https://github.com/ParthSanepara/github-action-runner) — `v1.0.0-rc1`
+Self-hosted **GitHub Actions runner** in a Docker image. Ephemeral by default: one job, then a clean re-register. Multi-arch (`amd64` / `arm64`), published to **Docker Hub** and **GHCR**.
+
+- 🔐 PAT **or GitHub App** auth, token kept out of the job environment
+- 🐋 Docker socket **or Docker-in-Docker** sidecar mode
+- 🏢 GitHub.com, **GitHub Enterprise Server** and GHE.com
+- 📦 `slim` and `full` variants · automated runner bumps · hardened release pipeline
+
+<a href="https://hub.docker.com/r/parthsanepara/github-action-runner"><img src="https://img.shields.io/docker/pulls/parthsanepara/github-action-runner?style=flat-square&logo=docker&logoColor=white&color=2496ED" /></a>
+<a href="https://hub.docker.com/r/parthsanepara/github-action-runner/tags"><img src="https://img.shields.io/docker/v/parthsanepara/github-action-runner?sort=semver&style=flat-square&label=version" /></a>
+<a href="https://hub.docker.com/r/parthsanepara/github-action-runner"><img src="https://img.shields.io/docker/image-size/parthsanepara/github-action-runner/latest?style=flat-square&label=size" /></a>
+<a href="https://github.com/ParthSanepara/github-action-runner/pkgs/container/github-action-runner"><img src="https://img.shields.io/badge/ghcr.io-available-181717?style=flat-square&logo=github" /></a>
+
+```bash
+docker run -d --restart=always \
+  -e GITHUB_PAT=ghp_xxx -e GITHUB_REPOSITORY=owner/repo \
+  parthsanepara/github-action-runner:latest
+```
+
+`Docker` `GitHub Actions` `Shell` `CI/CD` `Supply-chain security`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏷️ [PSLabel](https://github.com/hprs-in/PSLabel) — full-stack ESL, end to end
+The Electronic Shelf Label platform is growing into a complete stack, built in the open as it matures:
+
+- 🔩 **Firmware** — nRF54L + Zephyr, BLE ESL profile, e-paper driving
+- 🏭 **Production** — SoC-aware provisioning with OTP-backed device identity on **nRF54L10**
+- 📱 **Mobile app** — Flutter, **v0.1.0 shipped**: BLE transport with contract tests, ESL protocol codec checked against firmware-generated vectors, simulated tags, diagnostics
+- 🖥️ **Gateway** — [gateway UI](https://github.com/pslabel/pslabel-gateway-ui), [BLE agent](https://github.com/pslabel/pslabel-ble-agent) and [IoT agent](https://github.com/pslabel/pslabel-iot-agent)
+- 🛡️ Designed against **EU CRA** Annex I from day one
+
+`nRF54L` `Zephyr` `BLE ESL` `Flutter` `e-Paper` `Edge → Cloud`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📅 Recent milestones</b></summary>
+<br/>
+
+| When | What |
+|---|---|
+| Dec 2026 | 🐳 **github-action-runner v1.0.0-rc1**: GitHub App auth, DinD mode, GHES support, slim/full images |
+| Dec 2026 | 📱 **PSLabel mobile v0.1.0**: Flutter app with BLE ESL codec and tag simulator |
+| Dec 2026 | 🏭 **PSLabel production**: nRF54L10 provisioning with OTP identity (in progress) |
+| Sep 2026 | 🔁 **GitSync** launched on Product Hunt and the Chrome Web Store |
+| Sep 2026 | 🛡️ Started a structured **EU CRA** implementation program on my own products |
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/ParthSanepara/github-action-runner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ParthSanepara&repo=github-action-runner&theme=tokyonight&hide_border=true&border_radius=10" /></a>
+  <a href="https://github.com/ParthSanepara/GitSync"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ParthSanepara&repo=GitSync&theme=tokyonight&hide_border=true&border_radius=10" /></a>
+</p>
 
 ---
 
@@ -102,6 +175,28 @@ Chrome extension to **sync branches between GitHub repositories** without leavin
 
 ---
 
+### 🛡️ EU Cyber Resilience Act (CRA)
+
+> Regulation (EU) 2024/2847: every product with digital elements sold in the EU must be **secure by design** and **supported with security updates** for its whole life. I'm putting it into practice on my own devices first.
+
+| Date | Milestone | Status |
+|---|---|---|
+| **11 Sep 2026** | Art. 14 reporting of actively exploited vulnerabilities and incidents (24 h / 72 h / 14 days) | 🟢 In force |
+| **31 Dec 2026** | Product-specific harmonised standards expected | 🟡 Pending |
+| **11 Dec 2027** | Annex I requirements, CE marking and technical documentation fully apply | 🔵 Upcoming |
+
+**What I'm building into nRF / Zephyr products (PSLabel, HPRS):**
+
+- 🔑 **Secure boot and signed OTA updates** (MCUboot), with anti-rollback protection
+- 📦 **SBOMs** generated in CI for firmware and companion apps
+- 🧭 **Threat modelling** and Annex I requirement → control → evidence traceability
+- 📣 **Coordinated vulnerability disclosure**: CVD policy, `security.txt`, Art. 14 reporting runbook
+- 📁 **Technical documentation** drafted in Annex VII format
+
+🧪 **Shipping a connected device into the EU?** I offer **CRA gap assessments** for embedded / IoT products. Reach out on [LinkedIn](https://linkedin.com/in/parthsanepara).
+
+---
+
 ### 🛠️ Tech Stack
  
 <h4 align="center">Languages</h4>
@@ -151,7 +246,7 @@ Chrome extension to **sync branches between GitHub repositories** without leavin
 
 | Area | What I'm digging into |
 |---|---|
-| 🛡️ **EU Cyber Resilience Act (CRA)** | Secure boot & signed OTA, SBOMs, vulnerability handling and coordinated disclosure — applied to nRF / Zephyr products |
+| 🛡️ **Product security standards** | EN 18031, ETSI EN 303 645 and IEC 62443-4-2 — how they map onto CRA Annex I |
 | 📏 **BLE Channel Sounding & UWB** | High-accuracy distance measurement for tags and trackers |
 | 📡 **LPWAN** | NB-IoT, LTE-M, LoRaWAN — power profiles and coverage trade-offs |
 | 🛰️ **NTN** | Non-Terrestrial Networks for satellite IoT |
@@ -165,17 +260,36 @@ Chrome extension to **sync branches between GitHub repositories** without leavin
 - 🔋 Ultra-low-power embedded designs and battery-life optimization
 - 🌐 Open-source hardware/firmware for connected devices
 - 📡 Satellite-enabled and cellular IoT solutions
-- 🧪 **Need a BLE firmware review or nRF feasibility check?** Reach out on [LinkedIn](https://linkedin.com/in/parthsanepara).
+- 🧪 **Need a BLE firmware review, nRF feasibility check or CRA gap assessment?** Reach out on [LinkedIn](https://linkedin.com/in/parthsanepara).
+- 🐳 **Running self-hosted CI?** Try [github-action-runner](https://github.com/ParthSanepara/github-action-runner). Issues and PRs welcome.
 - ⭐ **Using GitSync?** I'd love your feedback — [write a review on Product Hunt](https://www.producthunt.com/products/gitsync/reviews/new) or [open an issue](https://github.com/ParthSanepara/GitSync/issues).
 
 ---
 
 ### 📊 GitHub Stats
 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ParthSanepara&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=10" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParthSanepara&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=10" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ParthSanepara&theme=tokyonight&hide_border=true&border_radius=10&date_format=M%20j%5B%2C%20Y%5D" />
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ParthSanepara/ParthSanepara/output/github-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ParthSanepara/ParthSanepara/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
+### ⚡ Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
 <p align="center">
