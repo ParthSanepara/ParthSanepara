@@ -289,12 +289,12 @@ Chrome extension to **sync branches between GitHub repositories** without leavin
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#48](https://github.com/ParthSanepara/github-action-runner/pull/48) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
-2. 🎉 Merged PR [#47](https://github.com/ParthSanepara/github-action-runner/pull/47) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
-3. ❌ Closed PR [#46](https://github.com/ParthSanepara/github-action-runner/pull/46) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
-4. 🗣 Commented on [#46](https://github.com/ParthSanepara/github-action-runner/pull/46#issuecomment-7689968316) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
-5. 💪 Opened PR [#47](https://github.com/ParthSanepara/github-action-runner/pull/47) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
-6. 🎉 Merged PR [#45](https://github.com/ParthSanepara/github-action-runner/pull/45) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
+1. 🎉 Merged PR [#61](https://github.com/ParthSanepara/github-action-runner/pull/61) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
+2. 💪 Opened PR [#61](https://github.com/ParthSanepara/github-action-runner/pull/61) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
+3. 🗣 Commented on [#38](https://github.com/ParthSanepara/github-action-runner/issues/38#issuecomment-7699261412) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
+4. 🎉 Merged PR [#60](https://github.com/ParthSanepara/github-action-runner/pull/60) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
+5. 💪 Opened PR [#60](https://github.com/ParthSanepara/github-action-runner/pull/60) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
+6. 🎉 Merged PR [#59](https://github.com/ParthSanepara/github-action-runner/pull/59) in [ParthSanepara/github-action-runner](https://github.com/ParthSanepara/github-action-runner)
 <!--END_SECTION:activity-->
 
 <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
